@@ -19,8 +19,8 @@ module.exports = {
       url: 'https://www.linkedin.com/in/bchiang7',
     },
     {
-      name: 'Codepen',
-      url: 'https://codepen.io/bchiang7',
+      name: 'Pinterest',
+      url: 'https://www.linkedin.com/in/bchiang7',
     },
   ],
 
